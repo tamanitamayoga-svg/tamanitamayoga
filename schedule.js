@@ -46,6 +46,13 @@ const publishedSchedules = [
     openHours: "OPEN\u6642\u9593 08:00-20:00\uff08\u6c34\u306e\u307f 13:00-18:00\uff09",
     openDays: [2, 3, 4, 6, 7, 11, 15, 17, 18, 23, 25, 26, 28, 30],
   },
+  {
+    year: 2026,
+    month: 12,
+    monthName: "\u5e2b\u8d70",
+    openHours: "OPEN\u6642\u9593 08:00-20:00\uff08\u6c34\u306e\u307f 13:00-18:00\uff09",
+    openDays: [1, 2, 4, 8, 9, 13, 15, 16, 18, 20, 21, 22, 23, 24, 26, 27, 29],
+  },
 ];
 
 const monthNames = [
