@@ -53,6 +53,13 @@ const publishedSchedules = [
     openHours: "OPEN\u6642\u9593 08:00-20:00\uff08\u6c34\u306e\u307f 13:00-18:00\uff09",
     openDays: [1, 2, 4, 8, 9, 13, 15, 16, 18, 20, 21, 22, 23, 24, 26, 27, 29],
   },
+  {
+    year: 2027,
+    month: 1,
+    monthName: "睦月",
+    openHours: "OPEN時間 08:00-20:00（水のみ 13:00-18:00）",
+    openDays: [6, 8, 9, 11, 13, 15, 19, 20, 27, 28, 29, 30],
+  },
 ];
 
 const monthNames = [
